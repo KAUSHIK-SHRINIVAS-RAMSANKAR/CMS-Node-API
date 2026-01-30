@@ -1,0 +1,88 @@
+{
+  /*Extension: Prettier*/
+  "prettier.enable": true,
+  "prettier.requireConfig": true,
+  "prettier.printWidth": 150,
+  "prettier.tabWidth": 2,
+  "prettier.semi": true,
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "none",
+  "prettier.arrowParens": "always",
+  "prettier.proseWrap": "always",
+  "prettier.requirePragma": false,
+  "prettier.insertPragma": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  /*Extension: ESLint*/
+  "eslint.enable": true,
+  "eslint.format.enable": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.format": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "eslint.validate": ["javascript", "typescript", "javascriptreact", "typescriptreact"],
+  /*Extension: Icon theme*/
+  "material-icon-theme.activeIconPack": "nest",
+  /*Extension: JS*/
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  /*Extension: JSON*/
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  /*Extension: Editor settings*/
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  /*Extension: Extension: Git*/
+  "git.rebaseWhenSync": true,
+  "git.autofetch": true,
+  "git.enableSmartCommit": true,
+  /*Extension: Package manager Configs*/
+  "npm.packageManager": "npm",
+  /*Extension: Auto save*/
+  "files.autoSave": "off",
+  /*Extension: TypeScript*/
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.suggest.autoImports": true,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  /*Extension: Sequelize*/
+  "files.associations": {
+    "*.model.ts": "typescript"
+  },
+  /*Extension: Code Spell Checker*/
+  "cSpell.enabled": true,
+  "cSpell.words": [
+    "analyzer",
+    "commitlint",
+    "DATETIME",
+    "endregion",
+    "eslintcache",
+    "frameguard",
+    "healthz",
+    "huskyrc",
+    "jspm",
+    "nestjs",
+    "Nuxt",
+    "NVARCHAR",
+    "servicebus",
+    "stylelintcache",
+    "Throttler",
+    "throttlers",
+    "TINYINT",
+    "topbar",
+    "tsnode",
+    "UNIQUEIDENTIFIER",
+    "uuidv",
+    "vuepress",
+    "wscript"
+  ]
+}
